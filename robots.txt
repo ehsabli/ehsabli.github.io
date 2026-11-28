@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ehsabli.github.io/ehsebha/sitemap.xml
